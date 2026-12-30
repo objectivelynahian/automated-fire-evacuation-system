@@ -87,7 +87,7 @@ Once powered, the system begins monitoring sensor readings and responding to det
 
 ## Project Context
 
-This project was developed by as an academic embedded-systems project.
+This project was developed as an academic embedded-systems project.
 The prototype demonstrates basic sensor integration, threshold-based decision-making, microcontroller programming, and coordinated hardware responses.
 
 **Disclaimer:** This is an educational, model-scale prototype intended for demonstration purposes. It is not a certified fire detection or building evacuation system and should not be used as a substitute for commercial fire-safety equipment.
